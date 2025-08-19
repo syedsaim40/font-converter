@@ -63,7 +63,7 @@ export default function Home() {
             onChange={(e) => setFile(e.target.files?.[0] || null)}
             className="hidden-input"
           />
-          <label htmlFor="fileInput">
+          <label htmlFor="fileInput" className="file_lable">
             <span>{file ? file.name : "Click or drag file here"}</span>
           </label>
 
