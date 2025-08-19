@@ -1,3 +1,4 @@
+/* Same base styles from earlier example */
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -23,18 +24,19 @@ body {
 }
 
 .card h1 {
-  font-size: 22px;
+  font-size: 1.375rem;
   margin-bottom: 8px;
   color: #333;
 }
 
 .card p {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #666;
   margin-bottom: 20px;
 }
 
 .upload-box {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -44,29 +46,40 @@ body {
   background: #fafafa;
   cursor: pointer;
   margin-bottom: 20px;
-  transition: background 0.2s;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .upload-box:hover {
   background: #f1f1f1;
 }
 
-.upload-box input {
+.upload-box.drag-active {
+  border-color: #4f46e5;
+  background: #eef2ff;
+}
+
+.hidden-input {
   display: none;
 }
 
 .upload-box span {
   color: #444;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
+.drag-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
 .btn {
   background: #4f46e5;
   color: #fff;
   border: none;
   border-radius: 10px;
   padding: 12px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   cursor: pointer;
   width: 100%;
   transition: background 0.2s;
