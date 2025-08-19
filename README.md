@@ -1,5 +1,7 @@
 # 🎨 PX → REM Converter
 
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 A simple and fast tool built with **Next.js** that converts all `font-size` values in CSS/SCSS files from **px → rem** (based on 16px = 1rem).
 
 ---
@@ -30,3 +32,5 @@ A simple and fast tool built with **Next.js** that converts all `font-size` valu
    git clone https://github.com/syedsaim40/font-converter.git
    cd px-to-rem-converter
 
+## 📝 License
+MIT License © 2025 [Syed Saim]
